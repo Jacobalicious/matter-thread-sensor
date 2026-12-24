@@ -1,0 +1,6 @@
+board:
+  name: sensor_v2
+  full_name: sensor-over-thread v2 (Ebyte E73 nRF52840)
+  vendor: custom
+  socs:
+  - name: nrf52840

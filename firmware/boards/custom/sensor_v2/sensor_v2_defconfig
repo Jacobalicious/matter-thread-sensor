@@ -1,0 +1,11 @@
+CONFIG_ARM_MPU=y
+CONFIG_GPIO=y
+CONFIG_USE_DT_CODE_PARTITION=y
+
+# 32.768 kHz crystal Y1 on P0.00/P0.01 (Epson Q13FC1350, 12.5 pF, 22 pF caps)
+CONFIG_CLOCK_CONTROL_NRF_K32SRC_XTAL=y
+CONFIG_CLOCK_CONTROL_NRF_K32SRC_50PPM=y
+# Fallback if the crystal does not start (bad joint / wrong caps): use the internal RC
+# oscillator instead (costs ~1 uA extra from calibration). Comment the two lines above, uncomment:
+# CONFIG_CLOCK_CONTROL_NRF_K32SRC_RC=y
+# CONFIG_CLOCK_CONTROL_NRF_K32SRC_500PPM=y

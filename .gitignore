@@ -1,0 +1,5 @@
+__pycache__/
+firmware/board*.hex
+firmware/prebuilt/sensor-debug.hex
+hardware/pcb/out/
+hardware/pcb/drc.txt
