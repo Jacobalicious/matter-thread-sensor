@@ -35,8 +35,8 @@ Something wrong? See [troubleshooting](docs/troubleshooting.md).
 | Sleep current about 2.5 uA (multimeter) | Yes |
 | Battery life | **Not yet.** The target is about 3 years; average current with the radio is not measured |
 | This version of the case, printed in PLA | Yes |
-| Pairing from an Android phone through Google | **Not yet** |
-| Pair button on the board | **Not yet** |
+| Pairing from an Android phone (Home Assistant app) | Yes |
+| Pair button on the board (hold 10 s to reset) | Yes |
 | Newer chips (rev 3, see the flash guide) | **Not yet.** Both test boards have older chips |
 
 ## Good to know
