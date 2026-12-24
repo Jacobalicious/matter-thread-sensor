@@ -2,7 +2,7 @@
 
 A tiny wireless sensor you can build yourself. It runs on a coin cell and works with Home Assistant over Matter + Thread.
 
-![The case, closed and open](docs/img/case.png)
+![The finished sensor: closed, board side, battery side](docs/img/real.jpg)
 
 - **Small:** about 37 x 23 x 49 mm with the case
 - **Sensor:** Sensirion SHT40
