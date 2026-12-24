@@ -34,7 +34,7 @@ Something wrong? See [troubleshooting](docs/troubleshooting.md).
 | Rejoins by itself after losing power | Yes |
 | Sleep current about 2.5 uA (multimeter) | Yes |
 | Battery life | **Not yet.** The target is about 3 years; average current with the radio is not measured |
-| This version of the case | **Not yet.** It passes a computer fit check; the first print is under way |
+| This version of the case, printed in PLA | Yes |
 | Pairing from an Android phone through Google | **Not yet** |
 | Pair button on the board | **Not yet** |
 | Newer chips (rev 3, see the flash guide) | **Not yet.** Both test boards have older chips |
